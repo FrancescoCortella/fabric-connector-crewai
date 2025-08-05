@@ -1,0 +1,5 @@
+azure-storage-file-datalake==12.21.0      # Latest stable ADLS Gen2 client :contentReference[oaicite:1]{index=1}
+azure-identity                            # Supports DefaultAzureCredential for OneLake
+crewai==0.148.0                           # CrewAI latest release :contentReference[oaicite:2]{index=2}
+openai                                    # Azure OpenAI support
+typing_extensions                        # Required by openai & crewai
